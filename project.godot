@@ -36,6 +36,10 @@ window/name="KeybeatRewrite"
 window/version="1.2.0"
 window/icon="uid://0lqg0g2di4xv"
 
+[dotnet]
+
+project/assembly_name="KeybeatRewrite"
+
 [editor_plugins]
 
 enabled=PackedStringArray()

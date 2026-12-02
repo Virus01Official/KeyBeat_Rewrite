@@ -63,6 +63,18 @@ var song_origins: Dictionary = {
 		"image": "res://assets/game_icons/Nullscape.jpg",
 		"url": "https://www.roblox.com/games/129279692364812/Nullscape"
 	},
+	
+	"Former Gardens": {
+		"game": "Roblox Nullscape",
+		"image": "res://assets/game_icons/Nullscape.jpg",
+		"url": "https://www.roblox.com/games/129279692364812/Nullscape"
+	},
+	
+	"INSURMOUNTABLE ABYSS": {
+		"game": "Roblox Nullscape",
+		"image": "res://assets/game_icons/Nullscape.jpg",
+		"url": "https://www.roblox.com/games/129279692364812/Nullscape"
+	},
 }
 
 var new_songs = [
@@ -72,6 +84,8 @@ var new_songs = [
 	"YARARARA",
 	"Displayholic feat. Hatsune Miku",
 	"Playback",
+	"Former Gardens",
+	"INSURMOUNTABLE ABYSS",
 ]
 
 @onready var search_bar = $Panel/SearchBar
